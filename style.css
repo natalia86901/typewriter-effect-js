@@ -7,3 +7,10 @@ body {
     margin-top: 300px;
     font-size: 100px;
 }
+
+@media (max-width: 800px) {
+    #par {
+    margin-top: 150px;
+    font-size: 52px;
+    }
+}
